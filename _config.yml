@@ -1,0 +1,12 @@
+title: eventtechblog
+description: Notes, ideas, and practical insights from the world of events and technology.
+url: "https://eventregistration.github.io"
+baseurl: "/eventtechblogs"
+
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+timezone: Asia/Kolkata
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
