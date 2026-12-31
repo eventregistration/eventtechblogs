@@ -69,3 +69,24 @@ h1, h2, h3 { line-height: 1.2; font-weight: 400; }
   .post-row time { font-size: 11px; }
   .site-footer { flex-direction: column; gap: 4px; }
 }
+
+
+.post-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 9px 0;
+  border-bottom: none;
+}
+
+.post-title {
+  font-size: 17px;
+  text-decoration: none;
+}
+
+.post-year {
+  color: #999;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+}
+
