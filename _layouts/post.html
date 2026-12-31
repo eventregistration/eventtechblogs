@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<article>
+<h1>{{ page.title | escape }}</h1>
+<p class="meta">{% if page.date %}{{ page.date | date: "%-d %B %Y" }}{% endif %}{% if page.author %}, by {{ page.author }}{% endif %}</p>
+{{ content }}
+</article>
