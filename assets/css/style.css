@@ -1,0 +1,25 @@
+:root{--ink:#24305e;--soft:#5b6690;--bg:#f3f6fb;--card:#fff;--line:#d5dcec;--pop:#e4577a}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg) radial-gradient(#cfd8ea 1px,transparent 1px) 0 0/28px 28px;color:var(--ink);font:18px/1.7 'Nunito Sans',sans-serif}
+a{color:inherit}
+h1,h2,h3,nav{font-family:Fraunces,Georgia,serif;line-height:1.2}
+nav{display:flex;justify-content:flex-end;gap:clamp(18px,3vw,48px);padding:20px clamp(16px,4vw,64px);font-size:1.15rem}
+nav a{text-decoration:none}nav a:hover{color:var(--pop)}
+main{flex:1;width:min(1760px,100% - 40px);margin:0 auto}
+header{text-align:center;padding:24px 0 56px}
+header h1{font-size:clamp(2.8rem,7vw,5.6rem);margin:0}
+header p{color:var(--soft);font-size:1.3rem;margin:12px 0}
+.grid{display:grid;gap:28px;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr))}
+.card{display:flex;align-items:center;gap:30px;padding:32px 36px;min-height:212px;background:var(--card);border:1px solid var(--line);border-radius:6px;text-decoration:none}
+.card:hover,.card:focus-visible{border-color:var(--pop)}
+.card h2{font-size:1.6rem;font-weight:500;margin:0 0 12px}
+time,.meta{color:var(--soft);font-size:1rem}
+.ticket{flex:none;width:120px;padding:7px;background:#fff;transform:rotate(-3deg);filter:drop-shadow(0 2px 4px #24305e40);-webkit-mask:radial-gradient(circle 9px at 50% 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 9px at 50% 100%,#0000 98%,#000) bottom/100% 51% no-repeat;mask:radial-gradient(circle 9px at 50% 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 9px at 50% 100%,#0000 98%,#000) bottom/100% 51% no-repeat}
+.ticket img{display:block;width:100%;aspect-ratio:5/6;object-fit:cover}
+article{max-width:760px;margin:20px auto;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:clamp(22px,5vw,56px)}
+article h1{font-size:clamp(2rem,5vw,3rem);margin:0}
+article img{max-width:100%}
+pre{overflow-x:auto;background:var(--bg);padding:16px}
+footer{margin-top:40px}
+footer img{display:block;width:100%;height:clamp(150px,17vw,300px);object-fit:cover;object-position:bottom}
+@media(max-width:500px){.card{gap:18px;padding:22px}.ticket{width:86px}.card h2{font-size:1.25rem}}
