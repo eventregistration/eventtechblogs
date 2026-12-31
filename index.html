@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<header><h1>{{ site.title }}</h1><p>{{ site.description }}</p></header>
+<div class="grid">
+{% for post in site.posts %}
+  {% assign n = forloop.index0 | modulo: 4 | plus: 1 %}
+  {% capture art %}/assets/img/art{{ n }}.svg{% endcapture %}
+  <a class="card" href="{{ post.url | relative_url }}">
+    <span class="ticket"><img src="{{ post.image | default: art | relative_url }}" alt=""></span>
+    <span><h2>{{ post.title | escape }}</h2><time>{{ post.date | date: "%Y" }}</time></span>
+  </a>
+{% endfor %}
+</div>
