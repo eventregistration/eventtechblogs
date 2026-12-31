@@ -1,4 +1,10 @@
-**Keywords:** RFID  for events, RFID event access management
+---
+layout: post
+title: "How RFID Improves Event Attendance Tracking"
+date: 2026-12-31 09:00:00 +0530
+image: /assets/img/checkin.jpg
+---
+![How RFID Improves Event Attendance Tracking]({{ page.image | relative_url }})
 
 # How RFID Improves Event Attendance Tracking
 
