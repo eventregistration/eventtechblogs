@@ -2,7 +2,7 @@
 layout: post
 title: "How RFID Improves Event Attendance Tracking"
 date: 2026-12-31 09:00:00 +0530
-image: /assets/img/checkin.jpg
+image: /assets/img/checkin.jpeg
 ---
 ![How RFID Improves Event Attendance Tracking]({{ page.image | relative_url }})
 
