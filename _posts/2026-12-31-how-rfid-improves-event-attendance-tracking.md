@@ -6,8 +6,6 @@ image: /assets/img/checkin.jpeg
 ---
 ![How RFID Improves Event Attendance Tracking]({{ page.image | relative_url }})
 
-# How RFID Improves Event Attendance Tracking
-
 ## **TL;DR**
 
 RFID helps event organizers record attendee entry, monitor session participation, and understand how visitors use different areas of a venue. With RFID for events, tagged badges or wristbands can communicate with readers to capture attendance information automatically. This data can support [faster check-ins](https://www.dreamcast.in/event-check-in-badge-printing), more accurate reports, better crowd planning, and smoother on-site operations. A well-configured RFID event access management system can also help manage entry permissions for different attendee categories.
